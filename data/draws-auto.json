@@ -1,7 +1,21 @@
 {
   "source": "https://www.superenalotto.it/archivio-estrazioni",
-  "updatedAt": "2026-11-25T03:05:52.368839+00:00",
+  "updatedAt": "2026-11-27T02:18:12.674398+00:00",
   "draws": [
+    {
+      "contest": "189",
+      "date": "2026-11-26",
+      "numbers": [
+        16,
+        19,
+        24,
+        58,
+        74,
+        87
+      ],
+      "jolly": 13,
+      "superstar": 22
+    },
     {
       "contest": "188",
       "date": "2026-11-24",
