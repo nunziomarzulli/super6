@@ -1,7 +1,21 @@
 {
   "source": "https://www.superenalotto.it/archivio-estrazioni",
-  "updatedAt": "2026-12-12T10:12:25.101495+00:00",
+  "updatedAt": "2026-12-13T08:00:35.448550+00:00",
   "draws": [
+    {
+      "contest": "198",
+      "date": "2026-12-12",
+      "numbers": [
+        13,
+        32,
+        42,
+        50,
+        55,
+        79
+      ],
+      "jolly": 52,
+      "superstar": 85
+    },
     {
       "contest": "197",
       "date": "2026-12-11",
